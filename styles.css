@@ -77,6 +77,12 @@ h1 { margin-bottom: 22px; font-size: clamp(48px, 7.3vw, 84px); line-height: .99;
 .button { min-height: 50px; padding: 0 20px; display: inline-flex; align-items: center; justify-content: center; gap: 14px; border-radius: 999px; text-decoration: none; font-size: 14px; font-weight: 700; transition: transform .2s ease, box-shadow .2s ease; }
 .button:hover { transform: translateY(-2px); }
 .button-primary { color: #fff; background: linear-gradient(120deg, #087f82, #22a994); box-shadow: 0 12px 26px rgba(8, 127, 130, .22); }
+.app-store-badge { min-height: 56px; padding: 7px 16px; display: inline-flex; align-items: center; gap: 11px; border: 1px solid #555; border-radius: 12px; color: #fff; background: #000; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+.app-store-badge:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, .2); }
+.app-store-logo { width: 27px; height: 27px; flex: none; fill: currentColor; }
+.app-store-copy { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.05; }
+.app-store-kicker { font-size: 10px; letter-spacing: .015em; }
+.app-store-name { font-size: 19px; font-weight: 600; letter-spacing: -.035em; }
 .text-link { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--text); font-size: 14px; font-weight: 650; }
 .availability-note { display: flex; align-items: center; gap: 9px; margin-top: 38px; color: var(--muted); font-size: 12px; }
 .availability-icon { color: var(--teal); font-size: 17px; }
